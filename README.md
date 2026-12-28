@@ -4,8 +4,6 @@
 
 I build APIs and data processing systems for financial services and scientific research. I hold a bachelor's degree in Computer Science from the Federal University of Espírito Santo (UFES), Brazil.
 
-At LABIC, I manage the social media data collection system and maintain the production environments for data collection and storage. At IUPI, I developed backend features with Django REST Framework, worked on asynchronous tasks with Celery and Redis, and wrote automated tests.
-
 [LinkedIn](https://www.linkedin.com/in/renan-campista-4397bb2b8/) · [Email](mailto:rennan.campistah@gmail.com)
 
 ## Featured project
