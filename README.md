@@ -4,7 +4,7 @@
 
 I build APIs and data processing systems for financial services and scientific research. I hold a bachelor's degree in Computer Science from the Federal University of Espírito Santo (UFES), Brazil.
 
-[LinkedIn](https://www.linkedin.com/in/renan-campista-4397bb2b8/) · [Email](mailto:rennan.campistah@gmail.com)
+[LinkedIn](https://www.linkedin.com/in/renan-campista-4397bb2b8/) · [Email](mailto:renan.campistah@hotmail.com)
 
 ## Tools I use
 
