@@ -6,14 +6,6 @@ I build APIs and data processing systems for financial services and scientific r
 
 [LinkedIn](https://www.linkedin.com/in/renan-campista-4397bb2b8/) · [Email](mailto:rennan.campistah@gmail.com)
 
-## Featured project
-
-### [Dataset Schema Profiler](https://github.com/RenanCampista/dataset-schema-profiler)
-
-A Python toolkit that maps social media exports to a common data model. For my undergraduate thesis, I worked with **250 datasets across 46 distinct schemas**, totaling about 61 GB.
-
-[Explore the sample records](https://github.com/RenanCampista/dataset-schema-profiler/blob/main/examples/README.md) to see how the toolkit handles inconsistent identifiers and flags records for review.
-
 ## Tools I use
 
 <p>
